@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PopupOKCancel matches snapshot 1`] = `
+<div>
+  <div
+    class="sc-bdvvtL huqkpu"
+  />
+  <div
+    class="sc-gsDKAQ fGhWCT"
+  >
+    <div
+      class="sc-dkPtRN jcaTtc"
+    >
+      <div
+        class="sc-eCImPb jszbiA"
+      >
+        <h3>
+          제목
+        </h3>
+        <div
+          class="message"
+        >
+          내용
+        </div>
+        <div
+          class="button-area"
+        >
+          <button
+            class="sc-hKwDye erQiQD"
+            color="teal"
+          >
+            확인
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

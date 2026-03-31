@@ -1,0 +1,142 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AuthForm renders correctly 1`] = `
+<div>
+  <div
+    class="sc-bdvvtL UckFJ"
+  >
+    <div
+      class="wrapper"
+    >
+      <div
+        class="gray-block"
+      >
+        <div>
+          <img
+            alt="welcome"
+            src="undraw_joyride_hnno.svg"
+          />
+          <div
+            class="welcome"
+          >
+            환영합니다!
+          </div>
+        </div>
+      </div>
+      <div
+        class="white-block"
+      >
+        <div
+          class="exit-wrapper"
+        >
+          <svg
+            fill="currentColor"
+            height="1em"
+            stroke="currentColor"
+            stroke-width="0"
+            tabindex="1"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+            />
+          </svg>
+        </div>
+        <div
+          class="block-content"
+        >
+          <div
+            class="sc-jRQBWg hamHQT"
+          >
+            <div
+              class="upper-wrapper"
+            >
+              <h2
+                data-testid="title"
+              >
+                회원가입
+              </h2>
+              <section>
+                <h4>
+                  이메일로 
+                  회원가입
+                </h4>
+                <form
+                  class="sc-gsDKAQ frvFLc"
+                >
+                  <input
+                    placeholder="이메일을 입력하세요."
+                    tabindex="2"
+                    value=""
+                  />
+                  <button
+                    tabindex="3"
+                  >
+                    회원가입
+                  </button>
+                </form>
+              </section>
+              <section>
+                <h4>
+                  소셜 계정으로 
+                  회원가입
+                </h4>
+                <div
+                  class="sc-hKwDye eeUgzb"
+                >
+                  <a
+                    class="sc-dkPtRN TiBWh"
+                    href="http://localhost:5000/api/v2/auth/social/redirect/github?next=/"
+                    style="background: rgb(39, 46, 51);"
+                    tabindex="4"
+                  >
+                    <svg>
+                      icon-github.svg
+                    </svg>
+                  </a>
+                  <a
+                    class="sc-dkPtRN bWMNeL"
+                    href="http://localhost:5000/api/v2/auth/social/redirect/google?next=/"
+                    style="background: white;"
+                    tabindex="5"
+                  >
+                    <svg>
+                      icon-google.svg
+                    </svg>
+                  </a>
+                  <a
+                    class="sc-dkPtRN TiBWh"
+                    href="http://localhost:5000/api/v2/auth/social/redirect/facebook?next=/"
+                    style="background: rgb(59, 89, 152);"
+                    tabindex="6"
+                  >
+                    <svg>
+                      icon-facebook.svg
+                    </svg>
+                  </a>
+                </div>
+              </section>
+            </div>
+            <div
+              class="foot"
+            >
+              <span>
+                계정이 이미 있으신가요?
+              </span>
+              <div
+                class="link"
+                data-testid="switchmode"
+                tabindex="7"
+              >
+                로그인
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AskChangeEditor matches snapshot 1`] = `
+<div>
+  <div
+    class="sc-bdvvtL huqkpu"
+  />
+  <div
+    class="sc-gsDKAQ fGhWCT"
+  >
+    <div
+      class="sc-dkPtRN jcaTtc"
+    >
+      <div
+        class="sc-eCImPb jszbiA"
+      >
+        <h3>
+          마크다운 에디터로 전환
+        </h3>
+        <div
+          class="message"
+        >
+          에디터 모드를 전환하시겠습니까?
+        </div>
+        <div
+          class="button-area"
+        >
+          <button
+            class="sc-hKwDye ipXmnS"
+            color="transparent"
+          >
+            취소
+          </button>
+          <button
+            class="sc-hKwDye erQiQD"
+            color="teal"
+          >
+            확인
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
